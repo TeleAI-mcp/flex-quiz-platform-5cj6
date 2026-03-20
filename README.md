@@ -1,2 +1,3 @@
-# flex-quiz-platform-5cj6
+# Flex Quiz Platform 5Cj6
+
 A repository to test GitHub automation for issue management.
